@@ -1,5 +1,7 @@
 # Cipherbot
 
+## If you want more bots add me on discord https://guns.lol/m2rcy
+
 Discord bot that automatically deletes user messages in one configured channel and kicks a member when they post an image attachment there. The bot never bans users.
 
 ## Requirements
